@@ -1,0 +1,3 @@
+ADM|A001|Lecturer|admin123
+STU|S001|Aisha|pass123
+STU|25124427|Tejeswar|mG2E5L?P

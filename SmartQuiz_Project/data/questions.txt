@@ -1,0 +1,5 @@
+Q001|Java|Which keyword creates a new object?|class|int|new|void|2|The new keyword allocates memory and calls the constructor.
+Q002|Java|Which loop always runs its body at least once?|for|while|do-while|foreach|2|A do-while checks its condition after running the body.
+Q003|Java|What is the index of the first element of an array?|1|0|-1|Depends on the array|1|Java arrays are zero-indexed.
+Q004|Java|Which keyword is used to inherit from a class?|implements|extends|inherits|super|1|A subclass uses extends to inherit from its parent class.
+Q005|Java|Which block always runs after try/catch?|finally|throw|static|default|0|The finally block runs whether or not an exception occurred.
